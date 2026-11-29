@@ -1,0 +1,64 @@
+{
+  "name": "ato-api",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "MPL-2.0",
+  "packageManager": "pnpm@10.32.1",
+  "scripts": {
+    "build:selfhost": "node selfhost/build.mjs",
+    "test:selfhost": "node selfhost/build.mjs && node --test selfhost/*.test.mjs",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@ai-sdk/anthropic": "^3.0.58",
+    "@ai-sdk/openai": "^2.0.99",
+    "@better-auth/passkey": "1.7.7",
+    "@better-auth/utils": "0.4.2",
+    "@cf-wasm/photon": "0.4.0",
+    "@cf-wasm/resvg": "^0.3.5",
+    "@hono/zod-validator": "^0.4.0",
+    "@jitl/quickjs-wasmfile-release-sync": "^0.32.0",
+    "@noble/ed25519": "^3.0.0",
+    "@noble/hashes": "^2.0.1",
+    "@rgrove/parse-xml": "^4.2.3",
+    "@types/node": "^25.2.1",
+    "acorn": "^8.18.0",
+    "ai": "^6.0.116",
+    "better-auth": "1.7.7",
+    "drizzle-orm": "^0.45.2",
+    "fflate": "^0.8.3",
+    "franc-min": "6.2.0",
+    "fzstd": "^0.1.1",
+    "hono": "^4.13.11",
+    "jose": "6.2.12",
+    "quickjs-emscripten": "^0.32.0",
+    "smol-toml": "^1.7.0",
+    "ulid": "^2.3.0",
+    "yaml": "^2.9.0",
+    "zod": "^3.24.0",
+    "zod-to-json-schema": "^3.25.2"
+  },
+  "devDependencies": {
+    "@cloudflare/vitest-pool-workers": "^0.8.0",
+    "@cloudflare/workers-types": "^4.20250204.0",
+    "@typescript-eslint/parser": "^8.72.1",
+    "drizzle-kit": "^0.31.8",
+    "esbuild": "0.25.4",
+    "eslint": "^10.13.0",
+    "jsqr": "1.4.0",
+    "miniflare": "4.20250906.0",
+    "playwright": "1.55.0",
+    "pngjs": "7.0.0",
+    "prettier": "^3.5.0",
+    "supports-color": "10.2.2",
+    "typescript": "^5.7.0",
+    "vitest": "^3.0.0",
+    "wrangler": "4.129.0"
+  },
+  "pnpm": {
+    "overrides": {
+      "@peculiar/asn1-schema": "2.9.4"
+    }
+  }
+}

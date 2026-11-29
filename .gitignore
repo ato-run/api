@@ -1,0 +1,27 @@
+node_modules/
+dist/
+.wrangler/
+.dev.vars
+.mf/
+
+# Registry private key
+registry-key.json
+*.key
+*.key.json
+.env.production
+.env.staging
+.env
+
+.DS_Store
+.gitignore.registry
+.secrets.*
+*.capsule
+
+# Internal operator scripts (not version-controlled)
+scripts/internal/
+
+.worktrees/
+.tmp/
+
+# Agent worktrees created by Claude Code. Never part of the repo.
+.claude/worktrees/
